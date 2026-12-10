@@ -276,8 +276,8 @@ resource "aws_eks_node_group" "node_group" {
 
   scaling_config {
 
-    desired_size = 4
-    max_size     = 6
+    desired_size = 2
+    max_size     = 3
     min_size     = 1
   }
 
@@ -296,7 +296,7 @@ resource "aws_eks_node_group" "node_group" {
 
 
 resource "aws_instance" "eks" {
-    ami           = "ami-0bc0b0e060b916605"
+    ami           = "ami-0f9601fd6d013c5fe"
     instance_type = "c7i-flex.large"
     subnet_id     = aws_subnet.public1.id
     vpc_security_group_ids = [aws_security_group.allow_all.id]
