@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: googlepay
-        image: image: 583960588058.dkr.ecr.us-east-1.amazonaws.com/shopping-site-googlepay:b1a284553fb543c5ccc4043462462ea3fade6171
+        image: 583960588058.dkr.ecr.us-east-1.amazonaws.com/shopping-site-googlepay:b1a284553fb543c5ccc4043462462ea3fade6171
         ports:
         - containerPort: 80
 ---
